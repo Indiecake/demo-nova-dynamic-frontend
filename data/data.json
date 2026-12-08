@@ -1,0 +1,77 @@
+[
+  {
+    "type": "hero",
+    "props": {
+      "brand": "Nova Dynamics",
+      "headline": "Ops clarity for growing teams",
+      "subheadline": "Coordinate work, surface risk early, and keep every handoff accountable across sites and shifts.",
+      "ctaLabel": "Request a demo",
+      "ctaHref": "#cta",
+      "imageSrc": "/hero-placeholder.svg",
+      "imageAlt": "Nova Dynamics operations workspace overview"
+    }
+  },
+  {
+    "type": "features",
+    "props": {
+      "title": "Built for operational pace",
+      "subtitle": "The essentials multi-site teams rely on when the next shift cannot wait.",
+      "items": [
+        {
+          "title": "Live runbooks",
+          "description": "Keep procedures current and searchable so every site follows the same play."
+        },
+        {
+          "title": "Signal routing",
+          "description": "Escalate the right alert to the right owner automatically—without noise."
+        },
+        {
+          "title": "Shift visibility",
+          "description": "See capacity, coverage gaps, and handoffs in one shared view."
+        }
+      ]
+    }
+  },
+  {
+    "type": "slider",
+    "props": {
+      "title": "Customer stories carousel",
+      "slides": []
+    }
+  },
+  {
+    "type": "pricing",
+    "props": {
+      "title": "Plans that scale with your footprint",
+      "subtitle": "Start lean with a single ops pod, then expand coverage as sites come online.",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "$49/mo",
+          "description": "For a single ops pod finding its rhythm.",
+          "features": ["Up to 10 seats", "Core runbooks", "Email support"],
+          "ctaLabel": "Start trial",
+          "ctaHref": "#cta"
+        },
+        {
+          "name": "Scale",
+          "price": "$149/mo",
+          "description": "For multi-site teams that need signal and coverage.",
+          "features": ["Unlimited seats", "Signal routing", "Priority support"],
+          "ctaLabel": "Talk to sales",
+          "ctaHref": "#cta",
+          "highlighted": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cta",
+    "props": {
+      "title": "Ready to steady your operations?",
+      "subtitle": "Book a walkthrough tailored to your sites, shifts, and handoff patterns.",
+      "ctaLabel": "Book a walkthrough",
+      "ctaHref": "#cta"
+    }
+  }
+]
