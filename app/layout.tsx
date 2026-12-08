@@ -20,7 +20,11 @@ export const metadata: Metadata = {
     "Ops clarity for growing teams — coordinate work, surface risk early, and keep every handoff accountable.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
